@@ -6,7 +6,7 @@ The Hotel Room Booking Management System is a Spring Boot-based application desi
 
 **Documentation**
 
-1. [Building the project](.home/Building-the-project)
+1. [Building the project](Home/Building-the-project)
 2. [CI setup](./home/CI-setup)
 3. [Database Structure](./home/Database%20Structure)
 4. [Project structure](./home/home)
