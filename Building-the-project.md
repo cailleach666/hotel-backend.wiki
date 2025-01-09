@@ -32,7 +32,7 @@ Before building or running the project, ensure the following prerequisites are m
    Before building the backend application you need to have a database running (go to README.md to see how you can start it).
 3. **Build the Frontend**:
 
-   `git clone `
+   `git clone https://github.com/cailleach666/hotel-frontend.git`
 
    Use npm to build frontend:
 
