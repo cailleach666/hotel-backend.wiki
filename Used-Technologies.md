@@ -1,0 +1,13 @@
+Here’s a detailed overview of the technologies used:
+
+* **Java 21:** The latest version of Java, offering improved performance, new features, and enhanced garbage collection.
+* **Spring Boot:** A robust framework that simplifies the development of Java-based enterprise applications. Spring Boot facilitates rapid development through convention over configuration, dependency injection, and built-in components for handling RESTful services.
+* **Spring Data JPA:** Part of the Spring ecosystem, Spring Data JPA simplifies database interactions by reducing boilerplate code needed for data access layers. It uses Java Persistence API (JPA) for ORM, making it easier to interact with relational databases like PostgreSQL.
+* **Gradle:** A build automation tool that simplifies dependency management and project configuration. It speeds up the build process and makes it easy to manage different environments, automate testing, and create Docker images for deployment.
+* **PostgreSQL:** An open-source, relational database system known for its reliability and feature-rich capabilities. PostgreSQL offers robust support for complex queries and transactions.
+* **Liquibase:** A database schema change management tool that tracks, manages, and applies database schema changes. Liquibase ensures that the database is always in sync with the application’s needs, making it easy to manage version control for database migrations.
+* **Docker:** Used to containerize the application, making it easy to deploy in various environments. Docker ensures consistency between development, testing, and production environments, reducing deployment issues and making scaling easier.
+* **Lombok:** A Java library that minimizes boilerplate code by generating common methods like getters, setters, constructors, and more through annotations. It simplifies the codebase, making it easier to read and maintain.
+* **Spring Boot Test (JUnit & MockMVC):** For writing and running unit and integration tests, ensuring that the application behaves as expected. MockMVC is used to simulate HTTP requests and verify responses without the need for an actual web server.
+* **Git & GitLab:** Version control system used to manage and track changes to the codebase. It enables collaborative development, tracks the history of changes, and integrates with CI/CD pipelines for automated deployment.
+* **CI/CD with GitLab:** Automates the process of building, testing, and deploying the application.
